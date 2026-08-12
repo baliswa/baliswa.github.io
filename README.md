@@ -1,12 +1,12 @@
-Hello, I'm Baliswa. Welcome to my Cybersecurity Portfolio
+# Hello, I'm Baliswa. Welcome to my Cybersecurity Portfolio
 
 This repository documents my cybersecurity learning journey, hands-on projects, investigations, and technical skills.
 
-🔐 About Me
+## 🔐 About Me
 
 I'm developing practical cybersecurity skills through hands-on labs, security investigations, and technical projects.
 
-🛠️ Skills
+## 🛠️ Skills
 
 Network Security
 TCP/IP & OSI Model
@@ -18,11 +18,11 @@ SQL
 Wireshark
 Security Analysis
 
-📂 Projects
+## 📂 Projects
 
 Network Traffic Analysis
 
-Analyzed network traffic using Wireshark to identify suspicious activity, investigate ICMP errors, and understand the protocols involved in a network incident.
+Analyzed network traffic using Wireshark to identify suspicious activity, investigate ICMP errors and understand the protocols involved in a network incident.
 
 Skills: Wireshark, TCP/IP, ICMP, Network Analysis
 
@@ -38,13 +38,12 @@ Documented common software vulnerabilities, their potential impact, and recommen
 
 Skills: Vulnerability Management, Risk Assessment, Security Controls
 
-📚 Certifications & Training
-
+## 📚 Certifications & Training
 
 Google Cybersecurity Professional Certificate
 Additional cybersecurity training and labs
 
-🎯 Currently Learning
+## 🎯 Currently Learning
 
 Network Security
 Linux
@@ -53,6 +52,10 @@ SIEM
 Incident Response
 Vulnerability Management
 
-📫 Contact
+## 📫 Contact
 
 [Add your email here]
+
+ ## Projects
+ -Detection Lab
+ -SOC Automation Project
