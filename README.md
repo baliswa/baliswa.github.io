@@ -57,5 +57,6 @@ Vulnerability Management
 [Add your email here]
 
  ## Projects
- -Detection Lab
- -SOC Automation Project
+ 
+ Detection Lab
+ SOC Automation Project
